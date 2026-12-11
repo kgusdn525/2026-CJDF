@@ -14,7 +14,7 @@ import { ArrowLink, PerfCard, Perforation, SectionHead } from "./Ornaments";
 import { Stretch } from "./Stretch";
 
 /** 동아리 부스 목록 및 배치도 공개 여부 (공개 시 true로 변경) */
-const SHOW_BOOTHS = true;
+const SHOW_BOOTHS = false;
 
 type Filter = "ALL" | BoothCategory;
 
