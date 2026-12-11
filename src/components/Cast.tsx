@@ -1,15 +1,14 @@
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import { cast, corners, isPending, teams, type Team } from "../content";
+import { cast, corners, isPending, teams, type Corner, type Team } from "../content";
 import { PerfCard, Perforation, SectionHead } from "./Ornaments";
 import { Stretch } from "./Stretch";
 
 /** 공연 팀 라인업 공개 여부 (공개 시 true로 변경) */
-const SHOW_TEAMS = false;
+const SHOW_TEAMS = true;
 
 const pendingClass = (value: string) => (isPending(value) ? "is-pending" : "");
 const cardNo = (index: number) => `NO. ${String(index + 1).padStart(2, "0")}`;
-type Corner = (typeof corners)[number];
 
 /** 참여 신청: 포스터 + 구글폼 버튼 */
 function ApplySheet({ corner, onClose }: { corner: Corner; onClose: () => void }) {

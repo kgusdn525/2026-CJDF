@@ -594,7 +594,20 @@ export const teams: Team[] = [
   },
 ];
 
-export const corners = [
+export type Corner = {
+  nameEn: string;
+  name: string;
+  part: string;
+  time: string;
+  duration: string;
+  when: string;
+  desc: string;
+  how: string;
+  applyPoster?: string;
+  applyUrl?: string;
+};
+
+export const corners: Corner[] = [
   {
     nameEn: "ON AIR",
     name: "보이는 라디오",
