@@ -5,7 +5,7 @@ import { PerfCard, Perforation, SectionHead } from "./Ornaments";
 import { Stretch } from "./Stretch";
 
 /** 공연 팀 라인업 공개 여부 (공개 시 true로 변경) */
-const SHOW_TEAMS = true;
+const SHOW_TEAMS = false;
 
 const pendingClass = (value: string) => (isPending(value) ? "is-pending" : "");
 const cardNo = (index: number) => `NO. ${String(index + 1).padStart(2, "0")}`;
