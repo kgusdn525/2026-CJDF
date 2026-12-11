@@ -1,0 +1,220 @@
+/*
+ * 업로드된 폰트 파일 등록
+ * - Mango Grotesque: 파일명 기준 굵기(Thin 100 ~ Black 900) + Italic
+ * - A시네마: 파일명 L/M/B 기준 300 / 500 / 700
+ *   라틴 문자는 경량 WOFF2 서브셋, 한글은 실제로 쓰일 때만 전체 파일을 내려받습니다.
+ *   (WOFF2를 지원하지 않는 브라우저는 업로드 원본 TTF를 사용)
+ */
+
+/* ---------- Pretendard Variable ---------- */
+@font-face {
+  font-family: "Pretendard Variable";
+  font-weight: 45 920;
+  font-style: normal;
+  font-display: swap;
+  src: url("/fonts/PretendardVariable.woff2") format("woff2");
+}
+
+/* ---------- Mango Grotesque ---------- */
+@font-face {
+  font-family: "Mango Grotesque";
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+  src: url("/fonts/MangoGrotesque-Thin.otf") format("opentype");
+}
+@font-face {
+  font-family: "Mango Grotesque";
+  font-style: italic;
+  font-weight: 100;
+  font-display: swap;
+  src: url("/fonts/MangoGrotesque-ThinItalic.otf") format("opentype");
+}
+@font-face {
+  font-family: "Mango Grotesque";
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src: url("/fonts/MangoGrotesque-ExtraLight.otf") format("opentype");
+}
+@font-face {
+  font-family: "Mango Grotesque";
+  font-style: italic;
+  font-weight: 200;
+  font-display: swap;
+  src: url("/fonts/MangoGrotesque-ExtraLightItalic.otf") format("opentype");
+}
+@font-face {
+  font-family: "Mango Grotesque";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("/fonts/MangoGrotesque-Light.otf") format("opentype");
+}
+@font-face {
+  font-family: "Mango Grotesque";
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url("/fonts/MangoGrotesque-LightItalic.otf") format("opentype");
+}
+@font-face {
+  font-family: "Mango Grotesque";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/MangoGrotesque-Regular.otf") format("opentype");
+}
+@font-face {
+  font-family: "Mango Grotesque";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/MangoGrotesque-Italic.otf") format("opentype");
+}
+@font-face {
+  font-family: "Mango Grotesque";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/MangoGrotesque-Medium.otf") format("opentype");
+}
+@font-face {
+  font-family: "Mango Grotesque";
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/MangoGrotesque-MediumItalic.otf") format("opentype");
+}
+@font-face {
+  font-family: "Mango Grotesque";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/MangoGrotesque-SemiBold.otf") format("opentype");
+}
+@font-face {
+  font-family: "Mango Grotesque";
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/MangoGrotesque-SemiBoldItalic.otf") format("opentype");
+}
+@font-face {
+  font-family: "Mango Grotesque";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/MangoGrotesque-Bold.otf") format("opentype");
+}
+@font-face {
+  font-family: "Mango Grotesque";
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/MangoGrotesque-BoldItalic.otf") format("opentype");
+}
+@font-face {
+  font-family: "Mango Grotesque";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("/fonts/MangoGrotesque-ExtraBold.otf") format("opentype");
+}
+@font-face {
+  font-family: "Mango Grotesque";
+  font-style: italic;
+  font-weight: 800;
+  font-display: swap;
+  src: url("/fonts/MangoGrotesque-ExtraBoldItalic.otf") format("opentype");
+}
+@font-face {
+  font-family: "Mango Grotesque";
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url("/fonts/MangoGrotesque-Black.otf") format("opentype");
+}
+@font-face {
+  font-family: "Mango Grotesque";
+  font-style: italic;
+  font-weight: 900;
+  font-display: swap;
+  src: url("/fonts/MangoGrotesque-BlackItalic.otf") format("opentype");
+}
+
+/* ---------- A시네마 (A Cinema) : 한글 전체 ---------- */
+@font-face {
+  font-family: "A Cinema";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src:
+    url("/fonts/ACinema-Light.woff2") format("woff2"),
+    url("/fonts/ACinema-Light.ttf") format("truetype");
+  unicode-range:
+    U+1100-11FF, U+3000-303F, U+3130-318F, U+3200-32FF, U+4E00-9FFF, U+A960-A97F, U+AC00-D7A3,
+    U+D7B0-D7FF, U+FF00-FFEF;
+}
+@font-face {
+  font-family: "A Cinema";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src:
+    url("/fonts/ACinema-Medium.woff2") format("woff2"),
+    url("/fonts/ACinema-Medium.ttf") format("truetype");
+  unicode-range:
+    U+1100-11FF, U+3000-303F, U+3130-318F, U+3200-32FF, U+4E00-9FFF, U+A960-A97F, U+AC00-D7A3,
+    U+D7B0-D7FF, U+FF00-FFEF;
+}
+@font-face {
+  font-family: "A Cinema";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src:
+    url("/fonts/ACinema-Bold.woff2") format("woff2"),
+    url("/fonts/ACinema-Bold.ttf") format("truetype");
+  unicode-range:
+    U+1100-11FF, U+3000-303F, U+3130-318F, U+3200-32FF, U+4E00-9FFF, U+A960-A97F, U+AC00-D7A3,
+    U+D7B0-D7FF, U+FF00-FFEF;
+}
+
+/* ---------- A시네마 (A Cinema) : 라틴·숫자 경량 서브셋 ---------- */
+@font-face {
+  font-family: "A Cinema";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src:
+    url("/fonts/ACinema-Light-latin.woff2") format("woff2"),
+    url("/fonts/ACinema-Light.ttf") format("truetype");
+  unicode-range:
+    U+0020-007E, U+00A9, U+00AE, U+00B0, U+00B7, U+00D7, U+2013-2014, U+2018-2019, U+201C-201D,
+    U+2026, U+2116, U+2190-2193, U+2197;
+}
+@font-face {
+  font-family: "A Cinema";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src:
+    url("/fonts/ACinema-Medium-latin.woff2") format("woff2"),
+    url("/fonts/ACinema-Medium.ttf") format("truetype");
+  unicode-range:
+    U+0020-007E, U+00A9, U+00AE, U+00B0, U+00B7, U+00D7, U+2013-2014, U+2018-2019, U+201C-201D,
+    U+2026, U+2116, U+2190-2193, U+2197;
+}
+@font-face {
+  font-family: "A Cinema";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src:
+    url("/fonts/ACinema-Bold-latin.woff2") format("woff2"),
+    url("/fonts/ACinema-Bold.ttf") format("truetype");
+  unicode-range:
+    U+0020-007E, U+00A9, U+00AE, U+00B0, U+00B7, U+00D7, U+2013-2014, U+2018-2019, U+201C-201D,
+    U+2026, U+2116, U+2190-2193, U+2197;
+}
