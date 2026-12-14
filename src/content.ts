@@ -616,9 +616,9 @@ export const corners: Corner[] = [
     duration: "15 MIN",
     when: "1부 14:00 (15분)",
     desc: "라디오 DJ가 진행하는 참여형 코너예요.",
-    how: SOON,
-    // applyPoster: asset("images/posters/poster-radio.jpg"),
-    // applyUrl: "https://docs.google.com/forms/d/e/1FAIpQLSfg7tpQ-rm93ZhFRXYTZiEJE6zpkU6AK3Np9zTvTw-fCM9g7w/viewform?usp=header",
+    how: "지금 신청하기",
+    applyPoster: asset("images/posters/poster-radio.jpg"),
+    applyUrl: "https://docs.google.com/forms/d/e/1FAIpQLSfg7tpQ-rm93ZhFRXYTZiEJE6zpkU6AK3Np9zTvTw-fCM9g7w/viewform?usp=header",
   },
   {
     nameEn: "CHOJI GUINNESS",
@@ -628,9 +628,9 @@ export const corners: Corner[] = [
     duration: "15 MIN",
     when: "2부 15:13 (15분)",
     desc: "참가자가 도전하고 심판이 판정하는 참여형 코너예요.",
-    how: SOON,
-    // applyPoster: asset("images/posters/poster-guinness.jpg"),
-    // applyUrl: "https://docs.google.com/forms/d/e/1FAIpQLScjqH_gML_fb62J2mo8t8PncV2_7hlTEnwAy_L0uHAp8PQTgw/viewform?usp=header",
+    how: "지금 신청하기",
+    applyPoster: asset("images/posters/poster-guinness.jpg"),
+    applyUrl: "https://docs.google.com/forms/d/e/1FAIpQLScjqH_gML_fb62J2mo8t8PncV2_7hlTEnwAy_L0uHAp8PQTgw/viewform?usp=header",
   },
 ];
 
