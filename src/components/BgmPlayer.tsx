@@ -10,16 +10,28 @@ const bgmAsset = (fileName: string) =>
 
 const TRACKS: Track[] = [
   {
-    title: "릴보이 - CREDIT (Feat. 염따, 기리보이, Zion.T)",
+    title: "Mariah Carey - All I Want For Christmas Is You",
     src: bgmAsset("bgm1.mp3"),
   },
   {
-    title: "태연 (TAEYEON) - 엔딩 크레딧 (Ending Credits)",
+    title: "릴보이 - CREDIT (Feat. 염따, 기리보이, Zion.T)",
     src: bgmAsset("bgm2.mp3"),
   },
   {
-    title: "엄정화 - Ending Credit",
+    title: "Wham! - Last Christmas",
     src: bgmAsset("bgm3.mp3"),
+  },
+  {
+    title: "태연 (TAEYEON) - 엔딩 크레딧 (Ending Credits)",
+    src: bgmAsset("bgm4.mp3"),
+  },
+  {
+    title: "Ariana Grande - Santa Tell Me",
+    src: bgmAsset("bgm5.mp3"),
+  },
+  {
+    title: "엄정화 - Ending Credit",
+    src: bgmAsset("bgm6.mp3"),
   },
 ];
 
@@ -529,7 +541,8 @@ export function BgmPlayer() {
                   opacity: 0.75,
                 }}
               >
-                TRACK 0{trackIndex + 1} / 0{TRACKS.length}
+                TRACK {String(trackIndex + 1).padStart(2, "0")} /{" "}
+                {String(TRACKS.length).padStart(2, "0")}
               </span>
 
               <div style={{ display: "flex", alignItems: "center", gap: "6px" }}>
