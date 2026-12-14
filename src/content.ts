@@ -598,7 +598,6 @@ export const teams: Team[] = [
     nameEn: ["BULSICHAK BAND"],
     nameKo: "불시착 밴드",
     songs: ["이적 - 하늘을 달리다"],
-    songNote: "외 추가 예정",
     members: [SOON],
   },
   {
@@ -606,6 +605,7 @@ export const teams: Team[] = [
     nameKo: "???",
     songs: [SOON],
     members: [SOON],
+      // members: ["홍지혁, 이건원 선생님"],
   },
 ];
 
