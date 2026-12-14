@@ -501,10 +501,11 @@ export const part2Timeline: TimelineItem[] = [
   { time: "15:13", title: "초지기네스", tag: "join" },
   { time: "15:28", title: "2부 추첨 ①", tag: "lottery" },
   { time: "15:34", title: "학생공연 5", note: "초일릿" },
-  { time: "15:40", title: "학생 & 교사 공연", note: "불시착 밴드" },
+  { time: "15:40", title: "신안산대 공연", note: SOON },
   { time: "16:00", title: "2부 추첨 ②", tag: "lottery" },
-  { time: "16:06", title: "신안산대 공연", note: SOON },
-  { time: "16:23", title: "엔딩 영상, 폐회사" },
+  { time: "16:06", title: "학생&선생님 공연", note: "불시착 밴드" },
+  { time: "16:12", title: "??? 공연", note: SOON },
+  { time: "16:23", title: "폐회사" },
   { time: "16:30", title: "종료" },
 ];
 
@@ -598,6 +599,12 @@ export const teams: Team[] = [
     nameKo: "불시착 밴드",
     songs: ["이적 - 하늘을 달리다"],
     songNote: "외 추가 예정",
+    members: [SOON],
+  },
+  {
+    nameEn: ["UNKNOWN"],
+    nameKo: "???",
+    songs: [SOON],
     members: [SOON],
   },
 ];
