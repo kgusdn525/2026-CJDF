@@ -576,7 +576,11 @@ export const teams: Team[] = [
     songs: ["터치드 - 하이라이트", "이하이 - 구원자", "유다빈밴드 - 항해", "임문세 - 붉은 노을"],
     members: [SOON],
   },
-  { nameEn: ["LEE HYEYOUNG"], nameKo: "이혜영", songs: [SOON], members: ["이혜영"] },
+  { nameEn: ["LEE HYEYOUNG"],
+    nameKo: "이혜영",
+    songs: [SOON],
+    members: [SOON],
+  },
   {
     nameEn: ["CHOILLIT"],
     nameKo: "초일릿",
@@ -584,7 +588,11 @@ export const teams: Team[] = [
     songNote: "3곡 매시업",
     members: [SOON],
   },
-  { nameEn: ["SHIN ANSAN UNIV."], nameKo: "신안산대학교", songs: [SOON], members: [SOON] },
+  { nameEn: ["SHIN ANSAN UNIV."],
+    nameKo: "신안산대학교",
+    songs: [SOON],
+    members: [SOON] 
+  },
   {
     nameEn: ["BULSICHAK BAND"],
     nameKo: "불시착 밴드",
