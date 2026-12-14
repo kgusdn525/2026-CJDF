@@ -504,7 +504,7 @@ export const part2Timeline: TimelineItem[] = [
   { time: "15:40", title: "신안산대 공연", note: SOON },
   { time: "16:00", title: "2부 추첨 ②", tag: "lottery" },
   { time: "16:06", title: "학생&선생님 공연", note: "불시착 밴드" },
-  { time: "16:12", title: "??? 공연", note: SOON },
+  { time: "16:12", title: "???" },
   { time: "16:23", title: "폐회사" },
   { time: "16:30", title: "종료" },
 ];
