@@ -5,7 +5,7 @@ import { Stretch } from "./Stretch";
 import { LotteryEntry } from "./LotteryEntry";
 
 /** 타임라인 공개 여부 (공개 시 true로 변경) */
-const SHOW_TIMELINE = true;
+const SHOW_TIMELINE = false;
 
 export function Timeline() {
   const [activeId, setActiveId] = useState(timeline.tabs[0].id);
