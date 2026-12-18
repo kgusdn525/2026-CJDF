@@ -492,13 +492,13 @@ export const part1Timeline: TimelineItem[] = [
   { time: "14:23", title: "학생공연 3", note: "황중사와 박이병" },
   { time: "14:29", title: "1부 추첨 ②", tag: "lottery" },
   { time: "14:35", title: "초지고 밴드부 공연" },
-  { time: "14:56", title: "1부 종료" },
+  { time: "14:55", title: "1부 종료" },
 ];
 
 export const part2Timeline: TimelineItem[] = [
   { time: "15:05", title: "2부 시작" },
     // { time: "15:07", title: "학생공연 4", note: "이혜영" },
-  { time: "15:13", title: "초지기네스", tag: "join" },
+  { time: "15:07", title: "초지기네스", tag: "join" },
   { time: "15:28", title: "2부 추첨 ①", tag: "lottery" },
   { time: "15:34", title: "학생공연 5", note: "초일릿" },
   { time: "15:40", title: "신안산대 공연", note: SOON },
@@ -646,7 +646,7 @@ export const corners: Corner[] = [
     nameEn: "CHOJI GUINNESS",
     name: "초지기네스",
     part: "PART 2",
-    time: "15:13",
+    time: "15:07",
     duration: "15 MIN",
     when: "2부 15:13 (15분)",
     desc: "참가자가 도전하고 심판이 판정하는 참여형 코너예요.",
