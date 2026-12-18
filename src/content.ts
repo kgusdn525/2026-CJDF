@@ -497,7 +497,7 @@ export const part1Timeline: TimelineItem[] = [
 
 export const part2Timeline: TimelineItem[] = [
   { time: "15:05", title: "2부 시작" },
-  { time: "15:07", title: "학생공연 4", note: "이혜영" },
+    // { time: "15:07", title: "학생공연 4", note: "이혜영" },
   { time: "15:13", title: "초지기네스", tag: "join" },
   { time: "15:28", title: "2부 추첨 ①", tag: "lottery" },
   { time: "15:34", title: "학생공연 5", note: "초일릿" },
@@ -581,12 +581,12 @@ export const teams: Team[] = [
     members: [SOON],
     // members: ["이아영, 장민하, 한정연, 정하원, 오서연, 이태인, 김린아, 김태은, 김동건"],
   },
-  { nameEn: ["LEE HYEYOUNG"],
-    nameKo: "이혜영",
-    songs: [SOON],
-    members: [SOON],
+  //  { nameEn: ["LEE HYEYOUNG"],
+  //  nameKo: "이혜영",
+  //  songs: [SOON],
+  //  members: [SOON],
     // members: ["이혜영"],
-  },
+  //  },
   {
     nameEn: ["CHOILLIT"],
     nameKo: "초일릿",
